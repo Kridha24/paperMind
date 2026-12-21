@@ -1,0 +1,27 @@
+# Environment variables & secrets
+.env
+*.env
+.env.local
+
+# Python venv and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Artifacts & data
+data/uploads/
+data/cache/
+Library/
+.streamlit/credentials.toml

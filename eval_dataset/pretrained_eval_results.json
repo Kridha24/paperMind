@@ -1,0 +1,1559 @@
+{
+  "timestamp": "2026-10-22T14:28:57Z",
+  "total_queries": 19,
+  "configurations": [
+    {
+      "config_name": "1. Lexical-Only (Baseline)",
+      "retrieval_mode": "lexical_only",
+      "embedding_provider": {
+        "model_name": "local-hash-projector-384",
+        "model_version": "1.0.0",
+        "dimension": 384,
+        "normalize": true,
+        "memory_requirement_mb": 1.8,
+        "is_pretrained": false,
+        "relevance_threshold": 0.42,
+        "high_confidence_threshold": 0.52
+      },
+      "precision_at_5": 0.805,
+      "recall_at_5": 1.0,
+      "refusal_precision": 0.833,
+      "refusal_recall": 1.0,
+      "citation_support": 1.0,
+      "isolation_violations": 0,
+      "unsupported_claims": 0,
+      "avg_latency_ms": 55.9,
+      "p50_latency_ms": 20.7,
+      "p95_latency_ms": 160.4,
+      "authentic_p5": 0.791,
+      "authentic_r5": 1.0,
+      "synthetic_p5": 0.825,
+      "synthetic_r5": 1.0,
+      "category_breakdown": {
+        "exact_keyword": {
+          "count": 4,
+          "p5": 0.725,
+          "r5": 1.0
+        },
+        "unseen_paraphrase": {
+          "count": 3,
+          "p5": 0.767,
+          "r5": 1.0
+        },
+        "abbreviation": {
+          "count": 2,
+          "p5": 0.75,
+          "r5": 1.0
+        },
+        "limitations": {
+          "count": 3,
+          "p5": 0.733,
+          "r5": 1.0
+        },
+        "cross_domain_negative": {
+          "count": 4,
+          "p5": 1.0,
+          "r5": 1.0
+        },
+        "partial_answer": {
+          "count": 1,
+          "p5": 0.4,
+          "r5": 1.0
+        },
+        "out_of_domain": {
+          "count": 1,
+          "p5": 1.0,
+          "r5": 1.0
+        }
+      },
+      "query_details": [
+        {
+          "id": "memgpt_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 125.1,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 154.4,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_honest_absence",
+          "category": "honest_absence",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 119.2,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 160.4,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_partial_answer",
+          "category": "partial_answer",
+          "paper_type": "authentic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 152.6,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_out_of_domain",
+          "category": "out_of_domain",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 147.4,
+          "citations": 0
+        },
+        {
+          "id": "atm_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 8.1,
+          "citations": 2
+        },
+        {
+          "id": "atm_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.8,
+          "citations": 2
+        },
+        {
+          "id": "atm_abbreviation",
+          "category": "abbreviation",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.4,
+          "citations": 2
+        },
+        {
+          "id": "atm_limitations",
+          "category": "limitations",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 8.4,
+          "citations": 1
+        },
+        {
+          "id": "atm_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 6.8,
+          "citations": 0
+        },
+        {
+          "id": "ceap_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 20.4,
+          "citations": 6
+        },
+        {
+          "id": "ceap_abbreviation_paraphrase",
+          "category": "abbreviation",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 21.1,
+          "citations": 6
+        },
+        {
+          "id": "ceap_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 20.0,
+          "citations": 6
+        },
+        {
+          "id": "ceap_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 23.1,
+          "citations": 0
+        },
+        {
+          "id": "caskin_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 18.5,
+          "citations": 6
+        },
+        {
+          "id": "caskin_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 21.4,
+          "citations": 6
+        },
+        {
+          "id": "caskin_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 18.7,
+          "citations": 6
+        },
+        {
+          "id": "caskin_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 20.7,
+          "citations": 0
+        }
+      ],
+      "memory_usage_mb": 525.3
+    },
+    {
+      "config_name": "2. Hash-Vector (Deterministic 384-d)",
+      "retrieval_mode": "vector_only",
+      "embedding_provider": {
+        "model_name": "local-hash-projector-384",
+        "model_version": "1.0.0",
+        "dimension": 384,
+        "normalize": true,
+        "memory_requirement_mb": 1.8,
+        "is_pretrained": false,
+        "relevance_threshold": 0.42,
+        "high_confidence_threshold": 0.52
+      },
+      "precision_at_5": 0.693,
+      "recall_at_5": 0.737,
+      "refusal_precision": 0.455,
+      "refusal_recall": 1.0,
+      "citation_support": 1.0,
+      "isolation_violations": 0,
+      "unsupported_claims": 0,
+      "avg_latency_ms": 54.8,
+      "p50_latency_ms": 19.5,
+      "p95_latency_ms": 162.5,
+      "authentic_p5": 0.636,
+      "authentic_r5": 0.636,
+      "synthetic_p5": 0.771,
+      "synthetic_r5": 0.875,
+      "category_breakdown": {
+        "exact_keyword": {
+          "count": 4,
+          "p5": 0.667,
+          "r5": 0.75
+        },
+        "unseen_paraphrase": {
+          "count": 3,
+          "p5": 0.333,
+          "r5": 0.333
+        },
+        "abbreviation": {
+          "count": 2,
+          "p5": 0.5,
+          "r5": 0.5
+        },
+        "limitations": {
+          "count": 3,
+          "p5": 0.833,
+          "r5": 1.0
+        },
+        "cross_domain_negative": {
+          "count": 4,
+          "p5": 1.0,
+          "r5": 1.0
+        },
+        "partial_answer": {
+          "count": 1,
+          "p5": 0.0,
+          "r5": 0.0
+        },
+        "out_of_domain": {
+          "count": 1,
+          "p5": 1.0,
+          "r5": 1.0
+        }
+      },
+      "query_details": [
+        {
+          "id": "memgpt_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 118.7,
+          "citations": 3
+        },
+        {
+          "id": "memgpt_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 0.0,
+          "r5": 0.0,
+          "is_refusal": true,
+          "latency_ms": 153.1,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_honest_absence",
+          "category": "honest_absence",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 121.1,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 162.5,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_partial_answer",
+          "category": "partial_answer",
+          "paper_type": "authentic",
+          "p5": 0.0,
+          "r5": 0.0,
+          "is_refusal": true,
+          "latency_ms": 151.1,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_out_of_domain",
+          "category": "out_of_domain",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 143.6,
+          "citations": 0
+        },
+        {
+          "id": "atm_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.0,
+          "r5": 0.0,
+          "is_refusal": true,
+          "latency_ms": 6.5,
+          "citations": 0
+        },
+        {
+          "id": "atm_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.6,
+          "citations": 1
+        },
+        {
+          "id": "atm_abbreviation",
+          "category": "abbreviation",
+          "paper_type": "authentic",
+          "p5": 0.0,
+          "r5": 0.0,
+          "is_refusal": true,
+          "latency_ms": 6.1,
+          "citations": 0
+        },
+        {
+          "id": "atm_limitations",
+          "category": "limitations",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.3,
+          "citations": 1
+        },
+        {
+          "id": "atm_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 6.5,
+          "citations": 0
+        },
+        {
+          "id": "ceap_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 20.0,
+          "citations": 4
+        },
+        {
+          "id": "ceap_abbreviation_paraphrase",
+          "category": "abbreviation",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 19.5,
+          "citations": 1
+        },
+        {
+          "id": "ceap_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 19.1,
+          "citations": 4
+        },
+        {
+          "id": "ceap_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 22.2,
+          "citations": 0
+        },
+        {
+          "id": "caskin_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.667,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 17.8,
+          "citations": 3
+        },
+        {
+          "id": "caskin_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "synthetic",
+          "p5": 0.0,
+          "r5": 0.0,
+          "is_refusal": true,
+          "latency_ms": 19.5,
+          "citations": 0
+        },
+        {
+          "id": "caskin_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 18.6,
+          "citations": 1
+        },
+        {
+          "id": "caskin_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 19.7,
+          "citations": 0
+        }
+      ],
+      "memory_usage_mb": 525.3
+    },
+    {
+      "config_name": "3. Hash-Hybrid (Hash + Lexical + Graph)",
+      "retrieval_mode": "hybrid",
+      "embedding_provider": {
+        "model_name": "local-hash-projector-384",
+        "model_version": "1.0.0",
+        "dimension": 384,
+        "normalize": true,
+        "memory_requirement_mb": 1.8,
+        "is_pretrained": false,
+        "relevance_threshold": 0.42,
+        "high_confidence_threshold": 0.52
+      },
+      "precision_at_5": 0.805,
+      "recall_at_5": 1.0,
+      "refusal_precision": 0.833,
+      "refusal_recall": 1.0,
+      "citation_support": 1.0,
+      "isolation_violations": 0,
+      "unsupported_claims": 0,
+      "avg_latency_ms": 54.7,
+      "p50_latency_ms": 20.9,
+      "p95_latency_ms": 161.2,
+      "authentic_p5": 0.791,
+      "authentic_r5": 1.0,
+      "synthetic_p5": 0.825,
+      "synthetic_r5": 1.0,
+      "category_breakdown": {
+        "exact_keyword": {
+          "count": 4,
+          "p5": 0.725,
+          "r5": 1.0
+        },
+        "unseen_paraphrase": {
+          "count": 3,
+          "p5": 0.767,
+          "r5": 1.0
+        },
+        "abbreviation": {
+          "count": 2,
+          "p5": 0.75,
+          "r5": 1.0
+        },
+        "limitations": {
+          "count": 3,
+          "p5": 0.733,
+          "r5": 1.0
+        },
+        "cross_domain_negative": {
+          "count": 4,
+          "p5": 1.0,
+          "r5": 1.0
+        },
+        "partial_answer": {
+          "count": 1,
+          "p5": 0.4,
+          "r5": 1.0
+        },
+        "out_of_domain": {
+          "count": 1,
+          "p5": 1.0,
+          "r5": 1.0
+        }
+      },
+      "query_details": [
+        {
+          "id": "memgpt_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 114.7,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 148.0,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_honest_absence",
+          "category": "honest_absence",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 116.4,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 161.2,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_partial_answer",
+          "category": "partial_answer",
+          "paper_type": "authentic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 151.0,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_out_of_domain",
+          "category": "out_of_domain",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 143.6,
+          "citations": 0
+        },
+        {
+          "id": "atm_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.7,
+          "citations": 2
+        },
+        {
+          "id": "atm_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.5,
+          "citations": 2
+        },
+        {
+          "id": "atm_abbreviation",
+          "category": "abbreviation",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.2,
+          "citations": 2
+        },
+        {
+          "id": "atm_limitations",
+          "category": "limitations",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 7.3,
+          "citations": 1
+        },
+        {
+          "id": "atm_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 7.3,
+          "citations": 0
+        },
+        {
+          "id": "ceap_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 20.9,
+          "citations": 6
+        },
+        {
+          "id": "ceap_abbreviation_paraphrase",
+          "category": "abbreviation",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 22.3,
+          "citations": 6
+        },
+        {
+          "id": "ceap_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 20.0,
+          "citations": 6
+        },
+        {
+          "id": "ceap_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 23.4,
+          "citations": 0
+        },
+        {
+          "id": "caskin_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 18.4,
+          "citations": 6
+        },
+        {
+          "id": "caskin_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 22.4,
+          "citations": 6
+        },
+        {
+          "id": "caskin_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 19.2,
+          "citations": 6
+        },
+        {
+          "id": "caskin_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 20.4,
+          "citations": 0
+        }
+      ],
+      "memory_usage_mb": 525.4
+    },
+    {
+      "config_name": "4. Pretrained-Vector (all-MiniLM-L6-v2)",
+      "retrieval_mode": "vector_only",
+      "embedding_provider": {
+        "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+        "model_version": "v2",
+        "dimension": 384,
+        "normalize": true,
+        "memory_requirement_mb": 135.0,
+        "is_pretrained": true,
+        "relevance_threshold": 0.38,
+        "high_confidence_threshold": 0.55
+      },
+      "precision_at_5": 0.763,
+      "recall_at_5": 0.895,
+      "refusal_precision": 0.8,
+      "refusal_recall": 0.8,
+      "citation_support": 1.0,
+      "isolation_violations": 0,
+      "unsupported_claims": 1,
+      "avg_latency_ms": 751.4,
+      "p50_latency_ms": 193.7,
+      "p95_latency_ms": 2431.0,
+      "authentic_p5": 0.755,
+      "authentic_r5": 0.818,
+      "synthetic_p5": 0.775,
+      "synthetic_r5": 1.0,
+      "category_breakdown": {
+        "exact_keyword": {
+          "count": 4,
+          "p5": 0.85,
+          "r5": 1.0
+        },
+        "unseen_paraphrase": {
+          "count": 3,
+          "p5": 0.833,
+          "r5": 1.0
+        },
+        "abbreviation": {
+          "count": 2,
+          "p5": 1.0,
+          "r5": 1.0
+        },
+        "limitations": {
+          "count": 3,
+          "p5": 0.533,
+          "r5": 1.0
+        },
+        "cross_domain_negative": {
+          "count": 4,
+          "p5": 0.75,
+          "r5": 0.75
+        },
+        "partial_answer": {
+          "count": 1,
+          "p5": 0.0,
+          "r5": 0.0
+        },
+        "out_of_domain": {
+          "count": 1,
+          "p5": 1.0,
+          "r5": 1.0
+        }
+      },
+      "query_details": [
+        {
+          "id": "memgpt_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 2431.0,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 2026.4,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_honest_absence",
+          "category": "honest_absence",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 1987.0,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 0.0,
+          "r5": 0.0,
+          "is_refusal": false,
+          "latency_ms": 2017.1,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_partial_answer",
+          "category": "partial_answer",
+          "paper_type": "authentic",
+          "p5": 0.0,
+          "r5": 0.0,
+          "is_refusal": false,
+          "latency_ms": 2015.9,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_out_of_domain",
+          "category": "out_of_domain",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 2044.1,
+          "citations": 0
+        },
+        {
+          "id": "atm_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 33.2,
+          "citations": 1
+        },
+        {
+          "id": "atm_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 37.6,
+          "citations": 2
+        },
+        {
+          "id": "atm_abbreviation",
+          "category": "abbreviation",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 44.4,
+          "citations": 1
+        },
+        {
+          "id": "atm_limitations",
+          "category": "limitations",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 45.4,
+          "citations": 1
+        },
+        {
+          "id": "atm_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 43.0,
+          "citations": 0
+        },
+        {
+          "id": "ceap_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 189.0,
+          "citations": 6
+        },
+        {
+          "id": "ceap_abbreviation_paraphrase",
+          "category": "abbreviation",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 188.8,
+          "citations": 3
+        },
+        {
+          "id": "ceap_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.2,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 190.7,
+          "citations": 6
+        },
+        {
+          "id": "ceap_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 192.5,
+          "citations": 0
+        },
+        {
+          "id": "caskin_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 193.7,
+          "citations": 6
+        },
+        {
+          "id": "caskin_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 199.9,
+          "citations": 5
+        },
+        {
+          "id": "caskin_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 195.8,
+          "citations": 5
+        },
+        {
+          "id": "caskin_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 201.5,
+          "citations": 0
+        }
+      ],
+      "memory_usage_mb": 525.4
+    },
+    {
+      "config_name": "5. Pretrained-Vector (BAAI/bge-small-en-v1.5)",
+      "retrieval_mode": "vector_only",
+      "embedding_provider": {
+        "model_name": "BAAI/bge-small-en-v1.5",
+        "model_version": "v1.5",
+        "dimension": 384,
+        "normalize": true,
+        "memory_requirement_mb": 110.0,
+        "is_pretrained": true,
+        "relevance_threshold": 0.65,
+        "high_confidence_threshold": 0.8
+      },
+      "precision_at_5": 0.784,
+      "recall_at_5": 1.0,
+      "refusal_precision": 0.833,
+      "refusal_recall": 1.0,
+      "citation_support": 1.0,
+      "isolation_violations": 0,
+      "unsupported_claims": 0,
+      "avg_latency_ms": 1512.3,
+      "p50_latency_ms": 408.7,
+      "p95_latency_ms": 4392.1,
+      "authentic_p5": 0.809,
+      "authentic_r5": 1.0,
+      "synthetic_p5": 0.75,
+      "synthetic_r5": 1.0,
+      "category_breakdown": {
+        "exact_keyword": {
+          "count": 4,
+          "p5": 0.775,
+          "r5": 1.0
+        },
+        "unseen_paraphrase": {
+          "count": 3,
+          "p5": 0.767,
+          "r5": 1.0
+        },
+        "abbreviation": {
+          "count": 2,
+          "p5": 0.75,
+          "r5": 1.0
+        },
+        "limitations": {
+          "count": 3,
+          "p5": 0.533,
+          "r5": 1.0
+        },
+        "cross_domain_negative": {
+          "count": 4,
+          "p5": 1.0,
+          "r5": 1.0
+        },
+        "partial_answer": {
+          "count": 1,
+          "p5": 0.4,
+          "r5": 1.0
+        },
+        "out_of_domain": {
+          "count": 1,
+          "p5": 1.0,
+          "r5": 1.0
+        }
+      },
+      "query_details": [
+        {
+          "id": "memgpt_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 4392.1,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 4253.3,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_honest_absence",
+          "category": "honest_absence",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 4073.0,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 4238.5,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_partial_answer",
+          "category": "partial_answer",
+          "paper_type": "authentic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 4056.2,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_out_of_domain",
+          "category": "out_of_domain",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 4024.0,
+          "citations": 0
+        },
+        {
+          "id": "atm_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 71.8,
+          "citations": 2
+        },
+        {
+          "id": "atm_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 88.9,
+          "citations": 2
+        },
+        {
+          "id": "atm_abbreviation",
+          "category": "abbreviation",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 90.7,
+          "citations": 2
+        },
+        {
+          "id": "atm_limitations",
+          "category": "limitations",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 85.5,
+          "citations": 1
+        },
+        {
+          "id": "atm_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 89.6,
+          "citations": 0
+        },
+        {
+          "id": "ceap_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 413.5,
+          "citations": 6
+        },
+        {
+          "id": "ceap_abbreviation_paraphrase",
+          "category": "abbreviation",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 403.9,
+          "citations": 5
+        },
+        {
+          "id": "ceap_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.2,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 401.8,
+          "citations": 6
+        },
+        {
+          "id": "ceap_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 408.7,
+          "citations": 0
+        },
+        {
+          "id": "caskin_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 408.4,
+          "citations": 6
+        },
+        {
+          "id": "caskin_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 416.6,
+          "citations": 6
+        },
+        {
+          "id": "caskin_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 407.6,
+          "citations": 6
+        },
+        {
+          "id": "caskin_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 409.5,
+          "citations": 0
+        }
+      ],
+      "memory_usage_mb": 567.7
+    },
+    {
+      "config_name": "6. Pretrained-Hybrid (BGE-small + Lexical + Graph)",
+      "retrieval_mode": "hybrid",
+      "embedding_provider": {
+        "model_name": "BAAI/bge-small-en-v1.5",
+        "model_version": "v1.5",
+        "dimension": 384,
+        "normalize": true,
+        "memory_requirement_mb": 110.0,
+        "is_pretrained": true,
+        "relevance_threshold": 0.65,
+        "high_confidence_threshold": 0.8
+      },
+      "precision_at_5": 0.805,
+      "recall_at_5": 1.0,
+      "refusal_precision": 0.833,
+      "refusal_recall": 1.0,
+      "citation_support": 1.0,
+      "isolation_violations": 0,
+      "unsupported_claims": 0,
+      "avg_latency_ms": 1510.3,
+      "p50_latency_ms": 411.2,
+      "p95_latency_ms": 4301.9,
+      "authentic_p5": 0.791,
+      "authentic_r5": 1.0,
+      "synthetic_p5": 0.825,
+      "synthetic_r5": 1.0,
+      "category_breakdown": {
+        "exact_keyword": {
+          "count": 4,
+          "p5": 0.725,
+          "r5": 1.0
+        },
+        "unseen_paraphrase": {
+          "count": 3,
+          "p5": 0.767,
+          "r5": 1.0
+        },
+        "abbreviation": {
+          "count": 2,
+          "p5": 0.75,
+          "r5": 1.0
+        },
+        "limitations": {
+          "count": 3,
+          "p5": 0.733,
+          "r5": 1.0
+        },
+        "cross_domain_negative": {
+          "count": 4,
+          "p5": 1.0,
+          "r5": 1.0
+        },
+        "partial_answer": {
+          "count": 1,
+          "p5": 0.4,
+          "r5": 1.0
+        },
+        "out_of_domain": {
+          "count": 1,
+          "p5": 1.0,
+          "r5": 1.0
+        }
+      },
+      "query_details": [
+        {
+          "id": "memgpt_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 4078.2,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 4237.2,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_honest_absence",
+          "category": "honest_absence",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 4197.0,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 4114.1,
+          "citations": 0
+        },
+        {
+          "id": "memgpt_partial_answer",
+          "category": "partial_answer",
+          "paper_type": "authentic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 4301.9,
+          "citations": 6
+        },
+        {
+          "id": "memgpt_out_of_domain",
+          "category": "out_of_domain",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 4046.4,
+          "citations": 0
+        },
+        {
+          "id": "atm_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 70.7,
+          "citations": 2
+        },
+        {
+          "id": "atm_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 92.5,
+          "citations": 2
+        },
+        {
+          "id": "atm_abbreviation",
+          "category": "abbreviation",
+          "paper_type": "authentic",
+          "p5": 0.5,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 89.0,
+          "citations": 2
+        },
+        {
+          "id": "atm_limitations",
+          "category": "limitations",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 86.1,
+          "citations": 1
+        },
+        {
+          "id": "atm_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "authentic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 86.0,
+          "citations": 0
+        },
+        {
+          "id": "ceap_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 408.9,
+          "citations": 6
+        },
+        {
+          "id": "ceap_abbreviation_paraphrase",
+          "category": "abbreviation",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 402.5,
+          "citations": 6
+        },
+        {
+          "id": "ceap_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.4,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 404.8,
+          "citations": 6
+        },
+        {
+          "id": "ceap_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 418.5,
+          "citations": 0
+        },
+        {
+          "id": "caskin_exact_keyword",
+          "category": "exact_keyword",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 423.6,
+          "citations": 6
+        },
+        {
+          "id": "caskin_unseen_paraphrase",
+          "category": "unseen_paraphrase",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 418.3,
+          "citations": 6
+        },
+        {
+          "id": "caskin_limitations",
+          "category": "limitations",
+          "paper_type": "synthetic",
+          "p5": 0.8,
+          "r5": 1.0,
+          "is_refusal": false,
+          "latency_ms": 408.4,
+          "citations": 6
+        },
+        {
+          "id": "caskin_cross_negative",
+          "category": "cross_domain_negative",
+          "paper_type": "synthetic",
+          "p5": 1.0,
+          "r5": 1.0,
+          "is_refusal": true,
+          "latency_ms": 411.2,
+          "citations": 0
+        }
+      ],
+      "memory_usage_mb": 567.7
+    }
+  ],
+  "system_info": {
+    "platform": "darwin",
+    "python_version": "3.9.6 (default, Aug 25 2026, 21:26:21) \n[Clang 21.0.0 (clang-2100.3.34.2)]",
+    "neo4j_live_status": false
+  }
+}

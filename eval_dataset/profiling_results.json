@@ -1,0 +1,84 @@
+{
+  "model_loading": {
+    "DeterministicHashProjector": {
+      "load_time_ms": 7.84,
+      "ram_increase_mb": 3.09,
+      "dimension": 384,
+      "weights_size_mb": 0.0
+    },
+    "all-MiniLM-L6-v2": {
+      "load_time_ms": 676.18,
+      "ram_increase_mb": 231.98,
+      "dimension": 384,
+      "weights_size_mb": 91.1
+    },
+    "BAAI/bge-small-en-v1.5": {
+      "load_time_ms": 79.79,
+      "ram_increase_mb": 94.75,
+      "dimension": 384,
+      "weights_size_mb": 67.2
+    }
+  },
+  "query_embedding": {
+    "DeterministicHashProjector": {
+      "cold_ms": 0.34,
+      "warm_mean_ms": 0.25,
+      "warm_p50_ms": 0.26,
+      "warm_p95_ms": 0.3
+    },
+    "all-MiniLM-L6-v2": {
+      "cold_ms": 7.9,
+      "warm_mean_ms": 2.85,
+      "warm_p50_ms": 2.7,
+      "warm_p95_ms": 3.3
+    },
+    "BAAI/bge-small-en-v1.5": {
+      "cold_ms": 26.37,
+      "warm_mean_ms": 10.47,
+      "warm_p50_ms": 9.32,
+      "warm_p95_ms": 15.22
+    }
+  },
+  "evidence_embedding": {
+    "DeterministicHashProjector": {
+      "unbatched_40_passages_ms": 57.8,
+      "batched_40_passages_ms": 56.8,
+      "per_passage_batched_ms": 1.42,
+      "batch_speedup_factor": 1.02
+    },
+    "all-MiniLM-L6-v2": {
+      "unbatched_40_passages_ms": 772.5,
+      "batched_40_passages_ms": 1573.6,
+      "per_passage_batched_ms": 39.34,
+      "batch_speedup_factor": 0.49
+    },
+    "BAAI/bge-small-en-v1.5": {
+      "unbatched_40_passages_ms": 1891.2,
+      "batched_40_passages_ms": 2324.1,
+      "per_passage_batched_ms": 58.1,
+      "batch_speedup_factor": 0.81
+    }
+  },
+  "vector_similarity": {
+    "DeterministicHashProjector": {
+      "sim_100_mean_ms": 2.373,
+      "sim_100_p50_ms": 2.179,
+      "sim_100_p95_ms": 3.233
+    },
+    "all-MiniLM-L6-v2": {
+      "sim_100_mean_ms": 2.679,
+      "sim_100_p50_ms": 2.747,
+      "sim_100_p95_ms": 3.226
+    },
+    "BAAI/bge-small-en-v1.5": {
+      "sim_100_mean_ms": 2.417,
+      "sim_100_p50_ms": 2.35,
+      "sim_100_p95_ms": 3.174
+    }
+  },
+  "subsystem_latencies_ms": {
+    "lexical_only": 4208.68,
+    "graph_traversal": 2.5,
+    "vector_uncached": 3868.27
+  }
+}

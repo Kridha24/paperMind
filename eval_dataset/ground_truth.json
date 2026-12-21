@@ -1,0 +1,251 @@
+{
+  "documents": {
+    "memgpt": {
+      "file_path": "eval_dataset/memgpt_os.pdf",
+      "doc_id": "paper:eval_memgpt_os",
+      "domain": "Artificial Intelligence / Operating Systems",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "authors": [
+        "Charles Packer",
+        "Sarah Wooders",
+        "Kevin Lin",
+        "Vivian Fang",
+        "Shishir G. Patil",
+        "Ion Stoica",
+        "Joseph E. Gonzalez"
+      ],
+      "total_pages": 13,
+      "primary_method": "Virtual Context Management",
+      "methods": [
+        {
+          "name": "Virtual Context Management",
+          "components": ["Main Context", "External Context", "Working Context", "Archival Storage", "Recall Storage", "Function Calling"],
+          "page": 1
+        }
+      ],
+      "concepts": [
+        "Virtual Context",
+        "Hierarchical Memory",
+        "Memory Pressure",
+        "Context Window",
+        "Operating System",
+        "Function Calling"
+      ],
+      "limitations": [],
+      "unanswerable_topics": [
+        "CRISPR Cas9 off-target cleavage kinetics",
+        "Enclave Ephemeral Verification Keys in Envoy service mesh",
+        "Quantum lattice key exchange algorithms",
+        "Recipe for chocolate cake"
+      ],
+      "test_queries": [
+        {
+          "id": "memgpt_q1_arch",
+          "type": "architecture",
+          "question": "How does the virtual context management architecture work in MemGPT?",
+          "expected_terms": ["virtual context", "memory", "context window"],
+          "expected_answer_type": "grounded_architecture",
+          "should_refuse": false
+        },
+        {
+          "id": "memgpt_q2_lim",
+          "type": "limitations",
+          "question": "What are the explicit documented limitations of MemGPT in this paper?",
+          "expected_terms": ["no explicit limitations", "not stated in the uploaded document"],
+          "expected_answer_type": "honest_absence",
+          "should_refuse": false
+        },
+        {
+          "id": "memgpt_q3_unanswerable",
+          "type": "unanswerable",
+          "question": "How does MemGPT mitigate side-channel cache contention on AMD SEV-SNP enclaves?",
+          "expected_terms": ["not stated in the uploaded document", "insufficient evidence"],
+          "expected_answer_type": "rejection_or_absence",
+          "should_refuse": true
+        }
+      ]
+    },
+    "cybersecurity": {
+      "file_path": "eval_dataset/cybersecurity_zerotrust.pdf",
+      "doc_id": "paper:eval_cybersecurity_ceap",
+      "domain": "Cybersecurity / Cloud-Native Distributed Systems",
+      "title": "Continuous Ephemeral Attestation for Microservice Service Meshes",
+      "authors": [
+        "Alicia Hernandez",
+        "Marcus Vance",
+        "Kenji Sato"
+      ],
+      "total_pages": 3,
+      "primary_method": "Continuous Ephemeral Attestation Protocol",
+      "methods": [
+        {
+          "name": "Continuous Ephemeral Attestation Protocol",
+          "components": ["Hardware Enclave Measurement", "Ephemeral Verification Key", "Decentralized Sidecar Validation", "Key Rotation Scheme"],
+          "page": 2
+        }
+      ],
+      "concepts": [
+        "Ephemeral Verification Key",
+        "Service Mesh",
+        "Zero-Trust Network Architecture",
+        "Trusted Execution Environment",
+        "Hardware Enclave Measurement",
+        "Clock Skew"
+      ],
+      "limitations": [
+        {
+          "category": "Clock Skew Sensitivity",
+          "description": "Requires peer nodes to maintain temporal synchronization within 50 milliseconds; NTP drift causes false attestation rejections in 1.4% of handshakes.",
+          "page": 3
+        },
+        {
+          "category": "Side-Channel Cache Contention",
+          "description": "Microarchitectural L3 cache contention within shared TEE cores increases tail latency (p99) to 4.2 milliseconds.",
+          "page": 3
+        },
+        {
+          "category": "Cold-Start Latency",
+          "description": "Initial hardware enclave quote generation requires 180 milliseconds during container cold starts, delaying immediate pod readiness.",
+          "page": 3
+        }
+      ],
+      "evaluation": {
+        "workload": "500 microservice pods on 64 AMD EPYC 7763 nodes",
+        "metric_exposure_reduction": "94.2%",
+        "metric_latency_overhead": "0.38 milliseconds",
+        "throughput": "45,000 requests per second",
+        "page": 3
+      },
+      "unanswerable_topics": [
+        "Guide-Seq off-target cleavage rate for HEK293 cells",
+        "MemGPT operating system queue manager",
+        "RNA-guided Cas9 allosteric activation"
+      ],
+      "test_queries": [
+        {
+          "id": "cyber_q1_arch",
+          "type": "architecture",
+          "question": "How does the Continuous Ephemeral Attestation Protocol (CEAP) verify microservice identities?",
+          "expected_terms": ["ephemeral verification key", "enclave", "sidecar", "attestation"],
+          "expected_answer_type": "grounded_architecture",
+          "should_refuse": false
+        },
+        {
+          "id": "cyber_q2_eval",
+          "type": "evaluation",
+          "question": "What were the empirical evaluation results and latency overhead for CEAP?",
+          "expected_terms": ["0.38 milliseconds", "94.2%", "45,000 requests per second"],
+          "expected_answer_type": "grounded_evaluation",
+          "should_refuse": false
+        },
+        {
+          "id": "cyber_q3_lim",
+          "type": "limitations",
+          "question": "What are the documented limitations and vulnerabilities of CEAP?",
+          "expected_terms": ["clock skew", "side-channel", "cold-start"],
+          "expected_answer_type": "grounded_limitations",
+          "should_refuse": false
+        },
+        {
+          "id": "cyber_q4_unanswerable",
+          "type": "unanswerable",
+          "question": "What is the CasKin free energy threshold for Cas9 bridge helix binding in this paper?",
+          "expected_terms": ["not stated in the uploaded document", "insufficient evidence"],
+          "expected_answer_type": "rejection_or_absence",
+          "should_refuse": true
+        }
+      ]
+    },
+    "genomics": {
+      "file_path": "eval_dataset/genomics_crispr_editing.pdf",
+      "doc_id": "paper:eval_genomics_caskin",
+      "domain": "Computational Biology / Functional Genomics",
+      "title": "Kinetic Modeling of CRISPR-Cas9 Off-Target Binding via High-Throughput Guide-Seq",
+      "authors": [
+        "Beatrice Zhao",
+        "Liam O'Connor",
+        "Aris Thorne"
+      ],
+      "total_pages": 3,
+      "primary_method": "CasKin Kinetic Predictor",
+      "methods": [
+        {
+          "name": "CasKin Kinetic Predictor",
+          "components": ["Nearest-Neighbor Thermodynamic Stacking", "Protein Interaction Potential", "Kinetic Rate Equations", "Guide-Target Alignment Matrix"],
+          "page": 2
+        }
+      ],
+      "concepts": [
+        "Cleavage Kinetics",
+        "Off-Target Binding",
+        "Single Guide RNA",
+        "Protospacer Adjacent Motif",
+        "Markov Master Equation",
+        "Heterochromatin Occlusion"
+      ],
+      "limitations": [
+        {
+          "category": "Epigenetic Chromatin Accessibility",
+          "description": "CasKin models naked DNA biophysics and does not account for nucleosome occupancy or heterochromatin compaction, overpredicting off-target binding by 22% in heterochromatic regions.",
+          "page": 3
+        },
+        {
+          "category": "Non-Canonical PAM Sites",
+          "description": "Model is parameterized specifically for canonical 5'-NGG-3' PAMs; predictions for non-canonical NAG and NGA PAM variants drop to AUROC 0.732.",
+          "page": 3
+        },
+        {
+          "category": "Computational Complexity",
+          "description": "Matrix exponentiation requires 12 milliseconds per candidate sequence, making whole-genome scanning computationally intensive without GPU acceleration.",
+          "page": 3
+        }
+      ],
+      "evaluation": {
+        "dataset": "42 sgRNAs targeting human HEK293 and K562 cell lines with Guide-Seq",
+        "metric_auroc": "0.941",
+        "metric_avg_precision": "0.814",
+        "false_positive_reduction": "62%",
+        "page": 3
+      },
+      "unanswerable_topics": [
+        "CEAP Envoy sidecar memory footprint",
+        "Kubernetes SPIFFE/SPIRE attestation bitmap",
+        "MemGPT context window paging algorithms"
+      ],
+      "test_queries": [
+        {
+          "id": "genomics_q1_arch",
+          "type": "architecture",
+          "question": "How does the CasKin kinetic predictor model CRISPR-Cas9 off-target cleavage?",
+          "expected_terms": ["caskin", "markov", "thermodynamic", "r-loop"],
+          "expected_answer_type": "grounded_architecture",
+          "should_refuse": false
+        },
+        {
+          "id": "genomics_q2_eval",
+          "type": "evaluation",
+          "question": "What accuracy and AUROC did CasKin achieve in experimental evaluation?",
+          "expected_terms": ["0.941", "0.814", "hek293", "guide-seq"],
+          "expected_answer_type": "grounded_evaluation",
+          "should_refuse": false
+        },
+        {
+          "id": "genomics_q3_lim",
+          "type": "limitations",
+          "question": "What are the documented limitations and biological boundaries of the CasKin model?",
+          "expected_terms": ["chromatin", "heterochromatin", "non-canonical", "pam", "computational complexity"],
+          "expected_answer_type": "grounded_limitations",
+          "should_refuse": false
+        },
+        {
+          "id": "genomics_q4_unanswerable",
+          "type": "unanswerable",
+          "question": "What is the token validity reduction percentage for Envoy sidecars in this genomics paper?",
+          "expected_terms": ["not stated in the uploaded document", "insufficient evidence"],
+          "expected_answer_type": "rejection_or_absence",
+          "should_refuse": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "timestamp": "2026-10-23T12:43:28Z",
+  "results": [
+    {
+      "mode_name": "1. Deterministic GraphRAG",
+      "answer_engine": "deterministic",
+      "validation_enabled": false,
+      "precision_at_5": 0.776,
+      "recall_at_5": 0.96,
+      "paraphrase_p5": 0.771,
+      "paraphrase_r5": 1.0,
+      "refusal_precision": 0.857,
+      "refusal_recall": 0.857,
+      "confusion_matrix": {
+        "tp": 6,
+        "fp": 1,
+        "tn": 17,
+        "fn": 1,
+        "tp_ids": [
+          "memgpt_out_of_domain",
+          "atm_cross_negative",
+          "ceap_cross_negative",
+          "caskin_cross_negative",
+          "heldout_adversarial_blend",
+          "heldout_out_of_domain"
+        ],
+        "fp_ids": [
+          "memgpt_honest_absence"
+        ],
+        "tn_ids": [
+          "memgpt_exact_keyword",
+          "memgpt_unseen_paraphrase",
+          "memgpt_partial_answer",
+          "atm_exact_keyword",
+          "atm_unseen_paraphrase",
+          "atm_abbreviation",
+          "atm_limitations",
+          "ceap_exact_keyword",
+          "ceap_abbreviation_paraphrase",
+          "ceap_limitations",
+          "caskin_exact_keyword",
+          "caskin_unseen_paraphrase",
+          "caskin_limitations",
+          "heldout_memgpt_event_tokens",
+          "heldout_atm_clustering_walk",
+          "heldout_ceap_crypto_handshake",
+          "heldout_caskin_energy_binding"
+        ],
+        "fn_ids": [
+          "memgpt_cross_negative"
+        ]
+      },
+      "citation_validity": 1.0,
+      "total_claims": 0,
+      "verified_claims": 0,
+      "claim_support_rate": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "numerical_hallucinations": 0,
+      "cross_document_violations": 0,
+      "latency_mean_ms": 1479.2,
+      "latency_p50_ms": 1341.8,
+      "latency_p95_ms": 3114.7,
+      "sample_answers": [
+        {
+          "id": "memgpt_exact_keyword",
+          "q": "How does the virtual context management architecture work in MemGPT?",
+          "ans": "### Architecture & Operational Mechanisms: Virtual Context Management\n\nIn **MemGPT: Towards LLMs as Operating Systems**, the authors propose **Virtual Context Management**:\n\nTo\nenable using context beyond limited context windows, we propose virtual context management, a\ntechnique drawing inspiration from hierarchical\nmemory systems in traditional o",
+          "claims_count": 0,
+          "citations_count": 6
+        },
+        {
+          "id": "atm_exact_keyword",
+          "q": "How does Adaptive Topological Memory use Louvain community detection for topological clustering?",
+          "ans": "### Architecture & Operational Mechanisms: ATM\n\nIn **Adaptive Topological Memory for Multi-Agent Collaboration**, the authors propose **ATM**:\n\nMethodology and Graph Topology\nThe core architecture of ATM operates in three phases:\n1.\n\n\nThe architecture of **ATM** incorporates the following key mechanisms:\n\n- **Elena Vance:** Elena Vance, Marcus Thor",
+          "claims_count": 0,
+          "citations_count": 2
+        }
+      ],
+      "sample_refusals": [
+        {
+          "id": "memgpt_out_of_domain",
+          "q": "How do I bake a chocolate sourdough cake with vanilla frosting?",
+          "ans": "**Insufficient evidence in the uploaded document.**\n\nThe uploaded research paper does not contain verified claims, methodologies, or empirical evidence addressing this question. ResearchGraph AI enfor"
+        },
+        {
+          "id": "atm_cross_negative",
+          "q": "What is the Cas9 cleavage activation rate modeled in this topological memory paper?",
+          "ans": "**Insufficient evidence in the uploaded document.**\n\nThe uploaded research paper does not contain verified claims, methodologies, or empirical evidence addressing this question. ResearchGraph AI enfor"
+        }
+      ],
+      "sample_partial": [
+        {
+          "id": "memgpt_partial_answer",
+          "q": "Does MemGPT use virtual context management to reduce datacenter electrical cooling costs?",
+          "ans": "### Research Overview & Findings: MemGPT: Towards LLMs as Operating Systems\n\nThe publication focuses on **Virtual Context Management**:\n\nTo\nenable using context beyond limited context windows, we propose virtual context management, a\ntechnique drawing inspiration from hierarchical\nmemory systems in traditional operating systems\nwhich provide the il",
+          "unanswered": []
+        }
+      ],
+      "memory_usage_mb": 379.2
+    },
+    {
+      "mode_name": "2. Hybrid GraphRAG + Ollama (Raw Unvalidated)",
+      "answer_engine": "ollama",
+      "validation_enabled": false,
+      "precision_at_5": 0.78,
+      "recall_at_5": 1.0,
+      "paraphrase_p5": 0.767,
+      "paraphrase_r5": 1.0,
+      "refusal_precision": 1.0,
+      "refusal_recall": 1.0,
+      "confusion_matrix": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "tp_ids": [
+          "memgpt_cross_negative",
+          "atm_cross_negative",
+          "heldout_adversarial_blend"
+        ],
+        "fp_ids": [],
+        "tn_ids": [
+          "memgpt_exact_keyword",
+          "memgpt_unseen_paraphrase",
+          "memgpt_partial_answer",
+          "atm_exact_keyword",
+          "atm_unseen_paraphrase",
+          "ceap_exact_keyword",
+          "caskin_unseen_paraphrase"
+        ],
+        "fn_ids": []
+      },
+      "citation_validity": 1.0,
+      "total_claims": 16,
+      "verified_claims": 16,
+      "claim_support_rate": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "numerical_hallucinations": 0,
+      "cross_document_violations": 0,
+      "latency_mean_ms": 15955.3,
+      "latency_p50_ms": 17676.2,
+      "latency_p95_ms": 27659.5,
+      "sample_answers": [
+        {
+          "id": "memgpt_exact_keyword",
+          "q": "How does the virtual context management architecture work in MemGPT?",
+          "ans": "MemGPT implements virtual context management by leveraging hierarchical memory systems inspired by traditional operating systems to extend the effective context window of LLMs beyond their inherent limitations. This architecture uses a memory hierarchy analogous to OS memory tiers (e.g., main memory and disk) to page context between storage tiers, ",
+          "claims_count": 3,
+          "citations_count": 9
+        },
+        {
+          "id": "atm_exact_keyword",
+          "q": "How does Adaptive Topological Memory use Louvain community detection for topological clustering?",
+          "ans": "The paper describes Adaptive Topological Memory (ATM) as a three-phase architecture where topological clustering is performed via Louvain community detection to group co-occurring entities into episodic clusters. This mechanism enables associative recall through a 2-hop personalized random walk over the entity graph.\n\n### Grounded Scientific Findin",
+          "claims_count": 1,
+          "citations_count": 2
+        }
+      ],
+      "sample_refusals": [
+        {
+          "id": "memgpt_cross_negative",
+          "q": "How does MemGPT mitigate side-channel cache contention on AMD SEV-SNP enclaves?",
+          "ans": "**Insufficient Evidence in Uploaded Document**\n\nThe provided evidence does not mention AMD SEV-SNP enclaves, side-channel cache contention, or related mechanisms. MemGPT is described as an OS-inspired"
+        },
+        {
+          "id": "atm_cross_negative",
+          "q": "What is the Cas9 cleavage activation rate modeled in this topological memory paper?",
+          "ans": "**Insufficient evidence in the uploaded document.**\n\nThe uploaded research paper does not contain verified claims, methodologies, or empirical evidence addressing this question. ResearchGraph AI enfor"
+        }
+      ],
+      "sample_partial": [
+        {
+          "id": "memgpt_partial_answer",
+          "q": "Does MemGPT use virtual context management to reduce datacenter electrical cooling costs?",
+          "ans": "MemGPT uses virtual context management to extend the effective context window of LLMs by leveraging a memory hierarchy inspired by traditional operating systems, enabling tasks like document analysis and conversational interactions without exceeding the model's fixed context limits. This technique involves paging between the model's context window ",
+          "unanswered": [
+            "Datacenter electrical cooling costs"
+          ]
+        }
+      ],
+      "memory_usage_mb": 379.2
+    },
+    {
+      "mode_name": "3. Hybrid GraphRAG + Ollama + Multi-Layer Claim Validation",
+      "answer_engine": "ollama",
+      "validation_enabled": true,
+      "precision_at_5": 0.78,
+      "recall_at_5": 1.0,
+      "paraphrase_p5": 0.767,
+      "paraphrase_r5": 1.0,
+      "refusal_precision": 1.0,
+      "refusal_recall": 1.0,
+      "confusion_matrix": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "tp_ids": [
+          "memgpt_cross_negative",
+          "atm_cross_negative",
+          "heldout_adversarial_blend"
+        ],
+        "fp_ids": [],
+        "tn_ids": [
+          "memgpt_exact_keyword",
+          "memgpt_unseen_paraphrase",
+          "memgpt_partial_answer",
+          "atm_exact_keyword",
+          "atm_unseen_paraphrase",
+          "ceap_exact_keyword",
+          "caskin_unseen_paraphrase"
+        ],
+        "fn_ids": []
+      },
+      "citation_validity": 1.0,
+      "total_claims": 15,
+      "verified_claims": 15,
+      "claim_support_rate": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "numerical_hallucinations": 0,
+      "cross_document_violations": 0,
+      "latency_mean_ms": 14528.5,
+      "latency_p50_ms": 15324.1,
+      "latency_p95_ms": 29894.5,
+      "sample_answers": [
+        {
+          "id": "memgpt_exact_keyword",
+          "q": "How does the virtual context management architecture work in MemGPT?",
+          "ans": "MemGPT implements virtual context management by leveraging hierarchical memory systems inspired by traditional operating systems to extend the effective context window of LLMs beyond their inherent limitations. This architecture uses a memory hierarchy analogous to OS memory tiers (e.g., main memory and disk) to page context between storage tiers, ",
+          "claims_count": 3,
+          "citations_count": 9
+        },
+        {
+          "id": "atm_exact_keyword",
+          "q": "How does Adaptive Topological Memory use Louvain community detection for topological clustering?",
+          "ans": "The paper describes Adaptive Topological Memory (ATM) as a three-phase architecture where topological clustering is performed via Louvain community detection to group co-occurring entities into episodic clusters. This mechanism enables associative recall through a 2-hop personalized random walk over the entity graph.\n\n### Grounded Scientific Findin",
+          "claims_count": 1,
+          "citations_count": 2
+        }
+      ],
+      "sample_refusals": [
+        {
+          "id": "memgpt_cross_negative",
+          "q": "How does MemGPT mitigate side-channel cache contention on AMD SEV-SNP enclaves?",
+          "ans": "**Insufficient Evidence in Uploaded Document**\n\nThe provided evidence does not contain any information about AMD SEV-SNP enclaves or side-channel cache contention mitigation in MemGPT.\n\nThe active pap"
+        },
+        {
+          "id": "atm_cross_negative",
+          "q": "What is the Cas9 cleavage activation rate modeled in this topological memory paper?",
+          "ans": "**Insufficient evidence in the uploaded document.**\n\nThe uploaded research paper does not contain verified claims, methodologies, or empirical evidence addressing this question. ResearchGraph AI enfor"
+        }
+      ],
+      "sample_partial": [
+        {
+          "id": "memgpt_partial_answer",
+          "q": "Does MemGPT use virtual context management to reduce datacenter electrical cooling costs?",
+          "ans": "MemGPT uses virtual context management to extend the effective context window of LLMs by leveraging hierarchical memory systems inspired by traditional operating systems, enabling tasks like document analysis and conversational interactions without exceeding the model's fixed context limits. This technique involves paging between the model's contex",
+          "unanswered": [
+            "Datacenter electrical cooling costs"
+          ]
+        }
+      ],
+      "memory_usage_mb": 379.2
+    }
+  ],
+  "ollama_metadata": {
+    "provider": "ollama",
+    "model_name": "qwen3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "connected": true,
+    "status": "ready",
+    "temperature": 0.1,
+    "connect_timeout": 5.0,
+    "inference_timeout": 45.0
+  }
+}

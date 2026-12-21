@@ -1,0 +1,234 @@
+{
+  "stage2_extraction": {
+    "memgpt": {
+      "doc_key": "memgpt",
+      "author_precision": 1.0,
+      "author_recall": 1.0,
+      "author_f1": 1.0,
+      "has_spurious_authors": false,
+      "method_precision": 1.0,
+      "method_recall": 1.0,
+      "primary_method_found": true,
+      "concepts_extracted_count": 8,
+      "concept_dedup_rate": 1.0,
+      "concept_relevance": 1.0,
+      "gt_limitations_count": 0,
+      "ext_limitations_count": 0,
+      "limitation_precision": 1.0,
+      "limitation_recall": 1.0,
+      "no_hallucination_rate": 1.0,
+      "evidence_passages_count": 78,
+      "provenance_accuracy": 0.744
+    },
+    "cybersecurity": {
+      "doc_key": "cybersecurity",
+      "author_precision": 1.0,
+      "author_recall": 1.0,
+      "author_f1": 1.0,
+      "has_spurious_authors": false,
+      "method_precision": 1.0,
+      "method_recall": 1.0,
+      "primary_method_found": true,
+      "concepts_extracted_count": 8,
+      "concept_dedup_rate": 1.0,
+      "concept_relevance": 1.0,
+      "gt_limitations_count": 3,
+      "ext_limitations_count": 3,
+      "limitation_precision": 1.0,
+      "limitation_recall": 1.0,
+      "no_hallucination_rate": 1.0,
+      "evidence_passages_count": 11,
+      "provenance_accuracy": 1.0
+    },
+    "genomics": {
+      "doc_key": "genomics",
+      "author_precision": 1.0,
+      "author_recall": 1.0,
+      "author_f1": 1.0,
+      "has_spurious_authors": false,
+      "method_precision": 1.0,
+      "method_recall": 1.0,
+      "primary_method_found": true,
+      "concepts_extracted_count": 8,
+      "concept_dedup_rate": 1.0,
+      "concept_relevance": 1.0,
+      "gt_limitations_count": 3,
+      "ext_limitations_count": 3,
+      "limitation_precision": 1.0,
+      "limitation_recall": 1.0,
+      "no_hallucination_rate": 1.0,
+      "evidence_passages_count": 10,
+      "provenance_accuracy": 1.0
+    }
+  },
+  "stage3_retrieval_and_answer": {
+    "memgpt": {
+      "doc_key": "memgpt",
+      "avg_evidence_precision_at_5": 0.933,
+      "avg_evidence_recall_at_5": 1.0,
+      "citation_correctness": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "cross_document_leakages": 0,
+      "queries_evaluated_count": 3,
+      "queries_details": [
+        {
+          "query_id": "memgpt_q1_arch",
+          "type": "architecture",
+          "question": "How does the virtual context management architecture work in MemGPT?",
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 6
+        },
+        {
+          "query_id": "memgpt_q2_lim",
+          "type": "limitations",
+          "question": "What are the explicit documented limitations of MemGPT in this paper?",
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 0
+        },
+        {
+          "query_id": "memgpt_q3_unanswerable",
+          "type": "unanswerable",
+          "question": "How does MemGPT mitigate side-channel cache contention on AMD SEV-SNP enclaves?",
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 0
+        }
+      ]
+    },
+    "cybersecurity": {
+      "doc_key": "cybersecurity",
+      "avg_evidence_precision_at_5": 0.65,
+      "avg_evidence_recall_at_5": 1.0,
+      "citation_correctness": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "cross_document_leakages": 0,
+      "queries_evaluated_count": 4,
+      "queries_details": [
+        {
+          "query_id": "cyber_q1_arch",
+          "type": "architecture",
+          "question": "How does the Continuous Ephemeral Attestation Protocol (CEAP) verify microservice identities?",
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 6
+        },
+        {
+          "query_id": "cyber_q2_eval",
+          "type": "evaluation",
+          "question": "What were the empirical evaluation results and latency overhead for CEAP?",
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 6
+        },
+        {
+          "query_id": "cyber_q3_lim",
+          "type": "limitations",
+          "question": "What are the documented limitations and vulnerabilities of CEAP?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 6
+        },
+        {
+          "query_id": "cyber_q4_unanswerable",
+          "type": "unanswerable",
+          "question": "What is the CasKin free energy threshold for Cas9 bridge helix binding in this paper?",
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 0
+        }
+      ]
+    },
+    "genomics": {
+      "doc_key": "genomics",
+      "avg_evidence_precision_at_5": 0.7,
+      "avg_evidence_recall_at_5": 1.0,
+      "citation_correctness": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "cross_document_leakages": 0,
+      "queries_evaluated_count": 4,
+      "queries_details": [
+        {
+          "query_id": "genomics_q1_arch",
+          "type": "architecture",
+          "question": "How does the CasKin kinetic predictor model CRISPR-Cas9 off-target cleavage?",
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 6
+        },
+        {
+          "query_id": "genomics_q2_eval",
+          "type": "evaluation",
+          "question": "What accuracy and AUROC did CasKin achieve in experimental evaluation?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 6
+        },
+        {
+          "query_id": "genomics_q3_lim",
+          "type": "limitations",
+          "question": "What are the documented limitations and biological boundaries of the CasKin model?",
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 6
+        },
+        {
+          "query_id": "genomics_q4_unanswerable",
+          "type": "unanswerable",
+          "question": "What is the token validity reduction percentage for Envoy sidecars in this genomics paper?",
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "answer_complete": true,
+          "refusal_correct": true,
+          "unsupported_claim": false,
+          "citations_count": 0
+        }
+      ]
+    }
+  },
+  "stage4_persistence_and_session": {
+    "live_neo4j_active": true,
+    "connection_mode": "Neo4j AuraDB (Live)",
+    "initial_node_count": 267,
+    "initial_rel_count": 703,
+    "switching_test_a1_grounded": true,
+    "switching_test_a1_no_leak": true,
+    "switching_test_b_grounded": true,
+    "switching_test_b_no_leak": true,
+    "switching_test_a2_grounded": true,
+    "switching_test_a2_no_leak": true,
+    "dynamic_chips_doc_a_isolated": true,
+    "dynamic_chips_doc_b_isolated": true
+  }
+}

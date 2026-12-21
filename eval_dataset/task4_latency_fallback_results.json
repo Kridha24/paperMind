@@ -1,0 +1,36 @@
+{
+  "mean_latency_ms": 24807.9,
+  "p50_latency_ms": 27139.9,
+  "p95_latency_ms": 29025.3,
+  "memory_peak_mb": 398.2,
+  "token_metrics": [
+    {
+      "prompt_tokens": 0,
+      "generated_tokens": 0,
+      "latency_ms": 29025.3
+    },
+    {
+      "prompt_tokens": 0,
+      "generated_tokens": 0,
+      "latency_ms": 28550.3
+    },
+    {
+      "prompt_tokens": 0,
+      "generated_tokens": 0,
+      "latency_ms": 13195.6
+    },
+    {
+      "prompt_tokens": 0,
+      "generated_tokens": 0,
+      "latency_ms": 26128.6
+    },
+    {
+      "prompt_tokens": 0,
+      "generated_tokens": 0,
+      "latency_ms": 27139.9
+    }
+  ],
+  "offline_fallback_verified": true,
+  "timeout_fallback_verified": true,
+  "malformed_json_recovery_verified": true
+}

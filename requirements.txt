@@ -1,0 +1,11 @@
+streamlit>=1.35.0
+neo4j>=5.18.0
+google-genai>=0.1.1
+google-generativeai>=0.8.0
+pydantic>=2.7.0
+pymupdf>=1.24.0
+plotly>=5.22.0
+networkx>=3.2.1
+python-dotenv>=1.0.1
+pytest>=8.0.0
+requests>=2.31.0
